@@ -1,0 +1,1 @@
+Welcome to the EuropaStation wiki! This is mostly a scratchpad for discussion and reference at the moment, so if you're looking for mechanics or how-to, you'd be better off asking on irc.sorcery.net #yonaguni or on the [forums](https://wetskrell.org/water).
