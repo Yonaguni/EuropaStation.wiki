@@ -18,3 +18,5 @@ Mechs are large, powerful suits that have a human pilot and can have numerous de
 + Enter the mech and activate maintenance protocols, then click with mech tools to install.
 
 ## Deconstruction
++ Activate maintenance protocols from inside the mech.
++ Crowbar.
