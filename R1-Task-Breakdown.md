@@ -1,6 +1,6 @@
-=== EUROPA STATION R1 TASK BREAKDOWN === 
+#EUROPA STATION R1 TASK BREAKDOWN
 
-== Core functionality
+##Core functionality
 
 	- Atmospherics
 		Loganbacca
@@ -20,7 +20,7 @@
 		- Vehicle momentum and inertia
 		- Newmechs cleanup/balancing/testing
 		
-QOL Backend
+##QOL Backend
 
 	- MySQL > native sqlite
 		Zuhayr
@@ -29,7 +29,7 @@ QOL Backend
 
 	- Pruning and refactoring player panel
 	
-Design and brainstorming
+##Design and brainstorming
 
 	- Antagonist types
 
@@ -39,7 +39,7 @@ Design and brainstorming
 		- Borderworld
 		- Europa
 
-Maps
+##Maps
 
 	- General Europa map discussion/finalizing (required before other tasks)
 		- Maintenance tunnels detail
@@ -60,7 +60,7 @@ Maps
 		- Ship ruin generator
 		- Abyss tunnel generator
 		
-Sprites
+##Sprites
 
 	- Jovian navy gear
 		- Uniform
