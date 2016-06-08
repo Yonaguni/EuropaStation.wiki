@@ -1,4 +1,4 @@
-#EUROPA STATION R1 TASK BREAKDOWN
+R1 TASK BREAKDOWN
 
 ##Core functionality
 
