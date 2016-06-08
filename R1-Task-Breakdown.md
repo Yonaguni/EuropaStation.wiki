@@ -32,8 +32,19 @@
 		
 ####QOL Backend
 #####MySQL > native sqlite (Zuhayr)
+- Reimplement bans.
+- Reimplement a database check interface.
+- Tick off all remaining crap on the PR.
+- Add all old staff to the new system.
+
 #####Pruning and refactoring admin verbs
+- Kill 90% of the old, unused or legacy verbs.
+- Unify them where possible.
+- Make a proper datum system to handle permissions/etc instead of the holder checks.
+
 #####Pruning and refactoring player panel
+- Remove genetics, remove transformations, integrate traitor panel into it as a drop down.
+- Possibly use a TGUI panel?
 
 ####Design and brainstorming
 #####Antagonists
