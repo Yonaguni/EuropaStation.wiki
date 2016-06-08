@@ -1,20 +1,20 @@
-R1 TASK BREAKDOWN
+##R1 TASK BREAKDOWN
 
-##Core functionality
+###Core functionality
 
-	- Atmospherics
+####Atmospherics
 		Loganbacca
 
-	- Fluids
+####Fluids
 		Loganbacca
 
-	- Conduits
+####Conduits
 		Zuhayr
 
-	- Mob AI
+####Mob AI
 		Zuhayr
 
-	- Vehicles
+####Vehicles
 		- Motorbike building
 		- Multi-passenger vehicles
 		- Vehicle momentum and inertia
@@ -22,48 +22,47 @@ R1 TASK BREAKDOWN
 		
 ##QOL Backend
 
-	- MySQL > native sqlite
+####MySQL > native sqlite
 		Zuhayr
 
-	- Pruning and refactoring admin verbs
+####Pruning and refactoring admin verbs
 
-	- Pruning and refactoring player panel
+####Pruning and refactoring player panel
 	
-##Design and brainstorming
+###Design and brainstorming
 
-	- Antagonist types
+####Antagonist types
 
-	- Mode types
+####Mode types
 
-	- Z-level distribution
+####Z-level distribution
 		- Borderworld
 		- Europa
 
-##Maps
-
-	- General Europa map discussion/finalizing (required before other tasks)
+###Maps
+####General Europa map discussion/finalizing (required before other tasks)
 		- Maintenance tunnels detail
 		- Science dome detail
 		- Government dome detail
 		- Abyss level structure
 		- Mines level structure
 	
-	- General Borderworld map discussion/finalizing (as above)
+####General Borderworld map discussion/finalizing (as above)
 		- Deep forest structure
 		- Mines/caves structure
 		- Deep desert structure
 		- Spaceport structure
 		- General detail/content placement.
 
-	- Random map generators
-		- Port TheWelp's dungeon generator and integrate it
-		- Ship ruin generator
-		- Abyss tunnel generator
+###Random map generators
+####Port TheWelp's dungeon generator and integrate it
+####Ship ruin generator
+####Abyss tunnel generator
 		
-##Sprites
+###Sprites
 
-	- Jovian navy gear
+####Jovian navy gear
 		- Uniform
 		- Hardsuit
 		
-	- Railgun component sprites for gun system
+###Railgun component sprites for gun system
