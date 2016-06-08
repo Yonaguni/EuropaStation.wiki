@@ -7,18 +7,23 @@
 - Move datanet/powernet behavior to a root object path.
 - Make terminal interfaces for all relevant machines.
 - Make terminals able to use TGUI for interfaces.
+
 #####Atmospherics (Loganbacca)
 - ???
+
 #####Fluids (Loganbacca)
 - ???
+
 #####Conduits (Zuhayr)
 - Rigorously test existing networks, get it working reliably.
 - Integrate pipe networks (collaborate with Logan)
 - Integrate powernets.
+
 #####Mob AI (Zuhayr)
 - Finish implementing old mobs.
 - Finish implementing required behaviors.
 - Polish/test/finalize PR.
+
 #####Vehicles
 - Motorbike building
 - Multi-passenger vehicles
@@ -37,10 +42,12 @@
 - Smuggler
 - Serial killer
 - Cultist
+
 #####Mode types
 - Cult
 - Uprising
 - Black tide
+
 #####Z-level distribution
 - Borderworld
 - Europa
@@ -52,12 +59,14 @@
 - Government dome detail
 - Abyss level structure
 - Mines level structure
+
 #####General Borderworld map discussion/finalizing (as above)
 - Deep forest structure
 - Mines/caves structure
 - Deep desert structure
 - Spaceport structure
 - General detail/content placement.
+
 #####Random map generators
 - Port TheWelp's dungeon generator and integrate it
 - Ship ruin generator
@@ -67,4 +76,5 @@
 #####Jovian navy gear
 - Uniform
 - Hardsuit
+
 #####Railgun component sprites for gun system
