@@ -24,6 +24,12 @@
 - Finish implementing required behaviors.
 - Polish/test/finalize PR.
 
+#####Gun system
+- Implement launchers.
+- Implement syringe guns.
+- Railgun component sprites.
+- Shakedown/balance.
+
 #####Vehicles
 - Motorbike building
 - Multi-passenger vehicles
@@ -88,4 +94,8 @@
 - Uniform
 - Hardsuit
 
-#####Railgun component sprites for gun system
+####Lore
+- Settle on concrete broad setting details.
+- Discuss removal/keeping of Skrell.
+- Update ingame references, blurbs, etc. where appropriate. 
+- Ensure all relevant, player-facing lore is represented in game; no wiki diving for important lore.
