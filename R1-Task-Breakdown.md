@@ -9,10 +9,9 @@
 - Make terminals able to use TGUI for interfaces.
 
 #####Atmospherics (Loganbacca)
-- ???
-
-#####Fluids (Loganbacca)
-- ???
+- Gases
+- Liquids
+- System to handle moving large volumes of liquid (flooding)
 
 #####Conduits (Zuhayr)
 - Rigorously test existing networks, get it working reliably.
