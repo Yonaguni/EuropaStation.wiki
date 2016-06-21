@@ -1,4 +1,4 @@
-====SPRITES NEEDED
+####SPRITES NEEDED
 - Fuse box (closed, open, closed-active, open-active, closed-destroyed, open-destroyed)
 - Diesel generator (on, off, destroyed)
 - Nuclear reactor components (walls, control rods, fuel rods, interior)
