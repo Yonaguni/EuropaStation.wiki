@@ -37,6 +37,7 @@ ITEMS (inventory item and to-scale world item)
 - Pen
 - Paper bin/sheaf
 - Clipboard
+- Butt bots
 - Body bag (folded, unrolled, open)
 - Switchblade
 - Switchblade build components
