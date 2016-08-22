@@ -1,7 +1,7 @@
 ####IMMEDIATE SPRITES NEEDED
-- Basic turf size is 64x64
+- Basic turf size is 32x32 but depth should be 64. ie. whatever is in a turf is 32x32 at the base and 64px tall. Look at existing sprites if this is confusing.
 - Perspective for world icons is 3/4, perspective for inventory icons is whatever looks good.
-- Colour variations should be done via colour blending at runtime ie. sprite them monochromatically.
+- Colour variations should be done via colour blending at runtime ie. sprite them monochromatically. Use the white and grey shades present in the crate and wall icons.
 
 INHANDS
 - Ignore for now.
@@ -94,8 +94,8 @@ STRUCTURES
 - IV drip
 - Stool
 - Chair
-- Bed
-- Closet (closed, open, welded)
+- Bed **Done**
+- Closet (closed, open, welded) **Done**
 - Filing cabinet
 - Small reagent tank (portable)
 - Large reagent tank (anchored, huge)
@@ -107,7 +107,7 @@ STRUCTURES
 - Meteorite
 - Scrap piles
 - Large plushies
-- Crate (closed, open, welded)
+- Crate (closed, open, welded) **Done**
 - Piano
 - Lattice
 - Pit/grave (open, filled in)
