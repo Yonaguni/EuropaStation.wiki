@@ -10,10 +10,6 @@
 
 #####Atmospherics
 - [ ] Reimplement simple gases
-- [ ] Try to optimize the fluid system.
-
-#####Lighting
-- [ ] Finish/polish.
 
 #####Conduits (Zuhayr)
 - [ ] Rigorously test existing networks, get it working reliably.
@@ -29,10 +25,6 @@
 - [ ] Newmechs cleanup/balancing/testing
 		
 ####QOL Backend
-
-#####Pruning and refactoring admin verbs
-- [ ] Unify admin verbs where possible.
-- [ ] Make a proper datum system to handle permissions/etc instead of the holder checks.
 
 ####Design and brainstorming
 #####Antagonists
