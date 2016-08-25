@@ -1,55 +1,38 @@
 ###R1 TASK BREAKDOWN
 
 ####Core functionality
+#####UI
+- [ ] Update to 64x64 icons and placement.
+
 #####Machines
-- [ ] Convert all required machines to Europa machine path.
-- [ ] Remove all unneeded machines.
-- [ ] Move datanet/powernet behavior to a root object path.
 - [ ] Make terminal interfaces for all relevant machines.
 - [ ] Make terminals able to use TGUI for interfaces.
 
-#####Atmospherics (Loganbacca)
-- [ ] Gases
-- [ ] Liquids
-- [ ] System to handle moving large volumes of liquid (flooding)
+#####Atmospherics
+- [ ] Reimplement simple gases
+- [ ] Try to optimize the fluid system.
+
+#####Lighting
+- [ ] Finish/polish.
 
 #####Conduits (Zuhayr)
 - [ ] Rigorously test existing networks, get it working reliably.
-- [ ] Integrate pipe networks (collaborate with Logan)
-- [ ] Integrate powernets.
-
-#####Mob AI (Zuhayr)
-- [ ] Finish implementing old mobs.
-- [ ] Finish implementing required behaviors.
-- [ ] Polish/test/finalize PR.
+- [ ] Reimplement functional pipe networks.
+- [ ] Reimplement functional powernets.
 
 #####Gun system
-- [ ] Implement launchers.
-- [ ] Implement syringe guns.
-- [ ] Railgun component sprites.
 - [ ] Shakedown/balance.
 
 #####Vehicles
 - [ ] Motorbike building
-- [ ] Multi-passenger vehicles
 - [ ] Vehicle momentum and inertia
 - [ ] Newmechs cleanup/balancing/testing
 		
 ####QOL Backend
-#####MySQL > native sqlite (Zuhayr)
-- [ ] Reimplement bans.
-- [ ] Reimplement a database check interface.
-- [ ] Tick off all remaining crap on the PR.
-- [ ] Add all old staff to the new system.
 
 #####Pruning and refactoring admin verbs
-- [ ] Kill 90% of the old, unused or legacy verbs.
-- [ ] Unify them where possible.
+- [ ] Unify admin verbs where possible.
 - [ ] Make a proper datum system to handle permissions/etc instead of the holder checks.
-
-#####Pruning and refactoring player panel
-- [ ] Remove genetics, remove transformations, integrate traitor panel into it as a drop down.
-- [ ] Possibly use a TGUI panel?
 
 ####Design and brainstorming
 #####Antagonists
@@ -84,17 +67,13 @@
 - [ ] General detail/content placement.
 
 #####Random map generators
-- [ ] Port TheWelp's dungeon generator and integrate it
 - [ ] Ship ruin generator
 - [ ] Abyss tunnel generator
 		
 ####Sprites
-#####Jovian navy gear
-- [ ] Uniform
-- [ ] Hardsuit
+- SEE R1 SPRITE LIST.
+- Implement world/inventory sprite split.
 
 ####Lore
-- Settle on concrete broad setting details.
-- Discuss removal/keeping of Skrell.
 - Update ingame references, blurbs, etc. where appropriate. 
 - Ensure all relevant, player-facing lore is represented in game; no wiki diving for important lore.
