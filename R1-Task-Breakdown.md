@@ -13,7 +13,6 @@
 
 #####Conduits (Zuhayr)
 - [ ] Rigorously test existing networks, get it working reliably.
-- [ ] Reimplement functional pipe networks.
 - [ ] Reimplement functional powernets.
 
 #####Gun system
