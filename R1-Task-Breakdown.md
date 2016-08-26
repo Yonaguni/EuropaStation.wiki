@@ -11,8 +11,7 @@
 #####Atmospherics
 - [ ] Reimplement simple gases
 
-#####Conduits (Zuhayr)
-- [ ] Rigorously test existing networks, get it working reliably.
+#####Conduits
 - [ ] Reimplement functional powernets.
 
 #####Gun system
