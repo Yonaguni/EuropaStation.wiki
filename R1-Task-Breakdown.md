@@ -2,7 +2,7 @@
 
 ####Core functionality
 #####UI
-- [ ] Update to 64x64 icons and placement.
+- [ ] Update the icon graphics.
 
 #####Machines
 - [ ] Make terminal interfaces for all relevant machines.
