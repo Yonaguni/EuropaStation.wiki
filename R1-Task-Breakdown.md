@@ -14,9 +14,6 @@
 #####Conduits
 - [ ] Reimplement functional powernets.
 
-#####Gun system
-- [ ] Shakedown/balance.
-
 #####Vehicles
 - [ ] Motorbike building
 - [ ] Vehicle momentum and inertia
