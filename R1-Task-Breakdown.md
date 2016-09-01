@@ -6,7 +6,7 @@
 
 #####Machines
 - [ ] Make terminal interfaces for all relevant machines.
-- [ ] Make terminals able to use TGUI for interfaces.
+- [ ] ~~Make terminals able to use TGUI for interfaces.~~ Being replaced with a custom built framework.
 
 #####Atmospherics
 - [ ] Reimplement simple gases
