@@ -11,13 +11,13 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Oxycodone | 1 ethanol 1 morphine **Catalysts:** 5 enzyme  | 1u | An effective and very addictive painkiller. |
 | Sterilizine | 1 ethanol 1 anti_toxin 1 hclacid  | 3u | Sterilizes wounds in preparation for surgery and thoroughly removes blood. |
 | Silicate | 1 aluminum 1 silicon 1 acetone  | 3u | A compound that can be used to reinforce glass. |
-| GC-161 | 1 radium 1 phosphorus 1 hclacid  | 3u | An extremely dangerous mutagenic compound. Keep away from children. |
+| GC-161 (previously unstable mutagen) | 1 radium 1 phosphorus 1 hclacid  | 3u | An extremely dangerous mutagenic compound. Keep away from children. |
 | Thermite | 1 aluminum 1 iron 1 acetone  | 3u | Thermite produces an aluminothermic reaction known as a thermite reaction. Can be used to melt walls. |
-| Glint | 1 mercury 1 sugar 1 lithium  | 3u | An illegal chemical compound used as drug. |
+| Glint (previously space drugs) | 1 mercury 1 sugar 1 lithium  | 3u | An illegal chemical compound used as drug. |
 | Space Lube | 1 water 1 silicon 1 acetone  | 4u | Lubricant is a substance introduced between two moving surfaces to reduce the friction and wear between them. giggity. |
 | Polytrinic acid | 1 sacid 1 hclacid 1 potassium  | 3u | Polytrinic acid is a an extremely corrosive chemical substance. |
 | Synaptizine | 1 sugar 1 lithium 1 water  | 3u | Synaptizine is used to treat various diseases. |
-| Entolimod | 1 radium 1 anti_toxin  | 2u | An artificial recombinant protein used to counter the effects of radiation poisoning. |
+| Entolimod (previously hyronalin) | 1 radium 1 anti_toxin  | 2u | An artificial recombinant protein used to counter the effects of radiation poisoning. |
 | Arithrazine | 1 entolimod 1 hydrazine  | 2u | Arithrazine is an unstable medication used for the most extreme cases of radiation poisoning. |
 | Impedrezene | 1 mercury 1 acetone 1 sugar  | 2u | Impedrezene is a narcotic that impedes one's ability by slowing down the higher brain cell functions. |
 | Fotiazine (previously kelotane) | 1 silicon 1 carbon  | 2u | Fotiazine is a drug derived from the TLR3 protein. It is used to treat burns. |
@@ -32,15 +32,15 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Ryetalyn | 1 arithrazine 1 carbon  | 2u | Ryetalyn can cure all genetic abnomalities via a catalytic process. |
 | Cryoxadone | 1 dexalin 1 water 1 acetone  | 3u | A chemical mixture with almost magical healing powers. Its main limitation is that the targets body temperature must be under 170K for it to metabolise correctly. |
 | Clonexadone | 1 cryoxadone 1 sodium 0.1 enzyme **Catalysts:** 5 enzyme  | 2u | A liquid compound similar to that used in the cloning process. Can be used to 'finish' the cloning process when used in conjunction with a cryo tube. |
-| Antibiotic (previously spaceacillin) | 1 cryptobiolin 1 adrenaline  | 2u | An all-purpose antibiotic. |
+| Antibiotics (previously spaceacillin) | 1 cryptobiolin 1 adrenaline  | 2u | An all-purpose antibiotic. |
 | Imidazoline | 1 carbon 1 hydrazine 1 anti_toxin  | 2u | Heals eye damage |
 | Ethylredoxrazine | 1 acetone 1 anti_toxin 1 carbon  | 3u | A powerful oxidizer that reacts with ethanol. |
 | Soporific | 1 chloralhydrate 4 sugar **Inhibitors:**  phosphorus  | 5u | An effective hypnotic used to treat insomnia. |
 | Chloral Hydrate | 1 ethanol 3 hclacid 1 water  | 1u | A powerful sedative. |
 | Potassium Chloride | 1 sodiumchloride 1 potassium  | 2u | A delicious salt that stops the heart when injected into cardiac muscle. |
 | Potassium Chlorophoride | 1 potassium_chloride 1 enzyme 1 chloralhydrate  | 4u | A specific chemical based on Potassium Chloride to stop the heart for surgery. Not safe to eat! |
-| Byphodine | 5 carpotoxin 5 stoxin 5 copper  | 2u | A strong neurotoxin that puts the subject into a death-like state. |
-| LSD | 1 silicon 1 hydrazine 1 anti_toxin  | 3u | A powerful hallucinogen, it can cause fatal effects in users. |
+| Byphodine (previously zombie powder) | 5 carpotoxin 5 stoxin 5 copper  | 2u | A strong neurotoxin that puts the subject into a death-like state. |
+| LSD (previously mindbreaker) | 1 silicon 1 hydrazine 1 anti_toxin  | 3u | A powerful hallucinogen, it can cause fatal effects in users. |
 | Lipozine | 1 sodiumchloride 1 ethanol 1 radium  | 3u | A chemical compound that causes a powerful fat-burning reaction. |
 | Azosurfactant | 2 hydrazine 2 carbon 1 sacid  | 5u | A isocyanate liquid that forms a foam when mixed with water. |
 | Diethylamine | 1 ammonia 1 ethanol  | 2u | A secondary amine, mildly corrosive. |
