@@ -7,6 +7,9 @@ You bought a ticket to a berth to travel from A to B. Regretting it yet?
 ###Preacher
 You're a passenger, but you get a cooler outfit and the power of faith.
 
+###Alien
+You're a representative from another culture.
+
 ## The crew
 ###Captain
 You chartered the ship and it's your cargo and reputation riding on the journey. Better do your best.
@@ -25,3 +28,9 @@ You keep the engine running and the hull patched.
 
 ###Ship's Doctor
 Jesus Christ how can one person bleed so much?
+
+###Computer
+Beep.
+
+###Robot
+Boop.
