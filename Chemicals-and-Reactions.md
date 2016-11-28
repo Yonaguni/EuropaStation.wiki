@@ -6,7 +6,7 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | --- | --- | --- | --- |
 | Adrenaline (previously inaprovaline) | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
 | Dylovene | 1 silicon 1 potassium 1 ammonia  | 3u | Dylovene is a broad-spectrum antitoxin. |
-| Morphine | 1 adrenaline 1 ethanol 1 acetone  | 3u | An opiod painkiller. |
+| Morphine (previously tramadol) | 1 adrenaline 1 ethanol 1 acetone  | 3u | An opiod painkiller. |
 | Paracetamol | 1 morphine 1 sugar 1 water  | 3u | Most probably know this as Tylenol, but this chemical is a mild, simple painkiller. |
 | Oxycodone | 1 ethanol 1 morphine **Catalysts:** 5 enzyme  | 1u | An effective and very addictive painkiller. |
 | Sterilizine | 1 ethanol 1 anti_toxin 1 hclacid  | 3u | Sterilizes wounds in preparation for surgery and thoroughly removes blood. |
