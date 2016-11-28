@@ -2,21 +2,14 @@
 
 ####Core functionality
 #####UI
-- [ ] Update the icon graphics.
+- [ ] Update the icon graphics with Erin's base work.
 
 #####Machines
-- [ ] Make terminal interfaces for all relevant machines.
-
-#####Atmospherics
-- [ ] Reimplement simple gases
-
-#####Conduits
-- [ ] Reimplement functional powernets.
+- [ ] Make terminal (HTML) interfaces for all relevant machines.
 
 #####Vehicles
 - [ ] Motorbike building
 - [ ] Vehicle momentum and inertia
-- [ ] Newmechs cleanup/balancing/testing
 		
 ####QOL Backend
 
@@ -33,33 +26,11 @@
 - [ ] Uprising
 - [ ] Black tide
 
-#####Z-level distribution
-- [ ] Borderworld
-- [ ] Europa
-
 ####Maps
-#####General Europa map discussion/finalizing (required before other tasks)
-- [ ] Maintenance tunnels detail
-- [ ] Science dome detail
-- [ ] Government dome detail
-- [ ] Abyss level structure
-- [ ] Mines level structure
-
-#####General Borderworld map discussion/finalizing (as above)
-- [ ] Deep forest structure
-- [ ] Mines/caves structure
-- [ ] Deep desert structure
-- [ ] Spaceport structure
-- [ ] General detail/content placement.
-
 #####Random map generators
 - [ ] Ship ruin generator
 - [ ] Abyss tunnel generator
 		
-####Sprites
-- SEE R1 SPRITE LIST.
-- Implement world/inventory sprite split.
-
 ####Lore
 - Update ingame references, blurbs, etc. where appropriate. 
 - Ensure all relevant, player-facing lore is represented in game; no wiki diving for important lore.
