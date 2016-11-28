@@ -14,6 +14,12 @@ Similar to the Petty Officer, however a bit more niche. It's less likely you're 
 #### Peace Officer
 A bit more unique than the petty officer, but not as specialized as the pilot, you are a peacekeeper. Likely trained to have a superior knowledge of SDPE colonial law than your counterparts, you are a diplomat and intermediary between the colonists and the government. Make of that what you will.
 
+####Computer
+Beep.
+
+####Robot
+Boop.
+
 ## Civil Dome
 
 ### Colony Liaison (_Faction Head_)
