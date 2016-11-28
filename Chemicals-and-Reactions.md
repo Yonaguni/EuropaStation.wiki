@@ -4,7 +4,7 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 
 | Chemical | Recipe | Product | Effects |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adrenaline (aka. inaprovaline) | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
+| Adrenaline (previously inaprovaline) | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
 | Dylovene | 1 silicon 1 potassium 1 ammonia  | 3u | Dylovene is a broad-spectrum antitoxin. |
 | Morphine | 1 adrenaline 1 ethanol 1 acetone  | 3u | An opiod painkiller. |
 | Paracetamol | 1 morphine 1 sugar 1 water  | 3u | Most probably know this as Tylenol, but this chemical is a mild, simple painkiller. |
@@ -20,20 +20,20 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Entolimod | 1 radium 1 anti_toxin  | 2u | An artificial recombinant protein used to counter the effects of radiation poisoning. |
 | Arithrazine | 1 entolimod 1 hydrazine  | 2u | Arithrazine is an unstable medication used for the most extreme cases of radiation poisoning. |
 | Impedrezene | 1 mercury 1 acetone 1 sugar  | 2u | Impedrezene is a narcotic that impedes one's ability by slowing down the higher brain cell functions. |
-| Fotiazine | 1 silicon 1 carbon  | 2u | Fotiazine is a drug derived from the TLR3 protein. It is used to treat burns. |
+| Fotiazine (previously kelotane) | 1 silicon 1 carbon  | 2u | Fotiazine is a drug derived from the TLR3 protein. It is used to treat burns. |
 | Peridaxon | 2 styptazine 2 clonexadone **Catalysts:** 5 enzyme  | 2u | Used to encourage recovery of internal organs and nervous systems. Medicate cautiously. |
 | Virus Food | 1 water 1 milk  | 5u | A mixture of water, milk, and oxygen. Virus cells can use this mixture to reproduce. |
 | Leporazine | 1 silicon 1 copper **Catalysts:** 5 enzyme  | 2u | Leporazine can be use to stabilize an individuals body temperature. |
 | Cryptobiolin | 1 potassium 1 acetone 1 sugar  | 3u | Cryptobiolin causes confusion and dizzyness. |
 | Alkysine | 1 hclacid 1 ammonia 1 anti_toxin  | 2u | Alkysine is a drug used to lessen the damage to neurological tissue after a catastrophic injury. Can heal brain tissue. |
 | Dexalin | 2 acetone 0.1 enzyme **Catalysts:** 1 enzyme **Inhibitors:** 1 water  | 1u | Dexalin is used in the treatment of oxygen deprivation. |
-| Styptazine | 1 adrenaline 1 carbon **Inhibitors:** 1 sugar  | 2u | An advanced form of styptic medication used for treating open wounds and bleeding. |
-| Jumpstart | 1 sugar 1 phosphorus 1 sulfur  | 3u | Jumpstart is a highly effective, highly -illegal-, long-lasting muscle stimulant. |
+| Styptazine (previously bicaridine) | 1 adrenaline 1 carbon **Inhibitors:** 1 sugar  | 2u | An advanced form of styptic medication used for treating open wounds and bleeding. |
+| Jumpstart (previously hyperzine) | 1 sugar 1 phosphorus 1 sulfur  | 3u | Jumpstart is a highly effective, highly -illegal-, long-lasting muscle stimulant. |
 | Ryetalyn | 1 arithrazine 1 carbon  | 2u | Ryetalyn can cure all genetic abnomalities via a catalytic process. |
 | Cryoxadone | 1 dexalin 1 water 1 acetone  | 3u | A chemical mixture with almost magical healing powers. Its main limitation is that the targets body temperature must be under 170K for it to metabolise correctly. |
 | Clonexadone | 1 cryoxadone 1 sodium 0.1 enzyme **Catalysts:** 5 enzyme  | 2u | A liquid compound similar to that used in the cloning process. Can be used to 'finish' the cloning process when used in conjunction with a cryo tube. |
-| Antibiotic | 1 cryptobiolin 1 adrenaline  | 2u | An all-purpose antibiotic. |
-| imidazoline | 1 carbon 1 hydrazine 1 anti_toxin  | 2u | Heals eye damage |
+| Antibiotic (previously spaceacillin) | 1 cryptobiolin 1 adrenaline  | 2u | An all-purpose antibiotic. |
+| Imidazoline | 1 carbon 1 hydrazine 1 anti_toxin  | 2u | Heals eye damage |
 | Ethylredoxrazine | 1 acetone 1 anti_toxin 1 carbon  | 3u | A powerful oxidizer that reacts with ethanol. |
 | Soporific | 1 chloralhydrate 4 sugar **Inhibitors:**  phosphorus  | 5u | An effective hypnotic used to treat insomnia. |
 | Chloral Hydrate | 1 ethanol 3 hclacid 1 water  | 1u | A powerful sedative. |
@@ -57,36 +57,13 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Citalopram | 1 lsd 1 carbon  | 3u | Stabilizes the mind a little. |
 | Paroxetine | 1 lsd 1 acetone 1 adrenaline  | 3u | Stabilizes the mind greatly, but has a chance of adverse effects. |
 | Nitroglycerin | 1 glycerol 1 pacid 1 sacid  | 2u | Nitroglycerin is a heavy, colorless, oily, explosive liquid obtained by nitrating glycerol. |
-| Red paint | 1 plasticide 3 water 1 crayon_dust_red  | 5u | This paint will stick to almost any object. |
-| Orange paint | 1 plasticide 3 water 1 crayon_dust_orange  | 5u | This paint will stick to almost any object. |
-| Yellow paint | 1 plasticide 3 water 1 crayon_dust_yellow  | 5u | This paint will stick to almost any object. |
-| Green paint | 1 plasticide 3 water 1 crayon_dust_green  | 5u | This paint will stick to almost any object. |
-| Blue paint | 1 plasticide 3 water 1 crayon_dust_blue  | 5u | This paint will stick to almost any object. |
-| Purple paint | 1 plasticide 3 water 1 crayon_dust_purple  | 5u | This paint will stick to almost any object. |
-| Grey paint | 1 plasticide 3 water 1 crayon_dust_grey  | 5u | This paint will stick to almost any object. |
-| Brown paint | 1 plasticide 3 water 1 crayon_dust_brown  | 5u | This paint will stick to almost any object. |
-| Blood paint | 1 plasticide 3 water 2 blood  | 5u | This paint will stick to almost any object. |
-| Milk paint | 1 plasticide 3 water 5 milk  | 5u | This paint will stick to almost any object. |
-| Orange juice paint | 1 plasticide 3 water 5 orangejuice  | 5u | This paint will stick to almost any object. |
-| Tomato juice paint | 1 plasticide 3 water 5 tomatojuice  | 5u | This paint will stick to almost any object. |
-| Lime juice paint | 1 plasticide 3 water 5 limejuice  | 5u | This paint will stick to almost any object. |
-| Carrot juice paint | 1 plasticide 3 water 5 carrotjuice  | 5u | This paint will stick to almost any object. |
-| Berry juice paint | 1 plasticide 3 water 5 berryjuice  | 5u | This paint will stick to almost any object. |
-| Grape juice paint | 1 plasticide 3 water 5 grapejuice  | 5u | This paint will stick to almost any object. |
-| Poison berry juice paint | 1 plasticide 3 water 5 poisonberryjuice  | 5u | This paint will stick to almost any object. |
-| Watermelon juice paint | 1 plasticide 3 water 5 watermelonjuice  | 5u | This paint will stick to almost any object. |
-| Lemon juice paint | 1 plasticide 3 water 5 lemonjuice  | 5u | This paint will stick to almost any object. |
-| Banana juice paint | 1 plasticide 3 water 5 banana  | 5u | This paint will stick to almost any object. |
-| Potato juice paint | 1 plasticide 3 water 5 potatojuice  | 5u | This paint will stick to almost any object. |
-| Carbon paint | 1 plasticide 3 water 1 carbon  | 5u | This paint will stick to almost any object. |
-| Aluminum paint | 1 plasticide 3 water 1 aluminum  | 5u | This paint will stick to almost any object. |
+| Paint | 1 plasticide 3 water 1 pigment (crayon dust, fruit juice) | 5u | This paint will stick to almost any object. |
 | Mutation Toxin | 1 enzyme  | 1u | A corruptive toxin produced by slimes. |
 | Slime Frost Oil | 1 enzyme  | 10u | A special oil that noticably chills the body. Extracted from Ice Peppers. |
 | Slime Capsaicin Oil | 1 blood  | 10u | This is what makes chilis hot. |
 | Slime Jam | 1 sugar  | 10u | A gooey semi-liquid produced from one of the deadliest lifeforms in existence. SO REAL. |
 | Slime Glycerol | 1 enzyme  | 8u | Glycerol is a simple polyol compound. Glycerol is sweet-tasting and of low toxicity. |
 | Advanced Mutation Toxin | 1 enzyme  | 1u | A dangerously unstable mutagen produced by slimes. |
-| Slime Golem | 1 enzyme  | 1u | A strange, glasslike substance that crystallizes matter. |
 | Hot Coco | 5 water 1 coco  | 5u | Made with love! And cocoa beans. |
 | Soy Sauce | 4 soymilk 1 sacid  | 5u | A salty sauce made from the soy plant. |
 | Ketchup | 2 tomatojuice 1 water 1 sugar  | 4u | Ketchup, catsup, whatever. It's tomato paste. |
