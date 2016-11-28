@@ -1,10 +1,10 @@
-If you have come to Europa from Bay or /tg/ (or related forks) you will likely find some confusingly renamed chemicals and adjusted **recipes. This page will list all chemicals and their effects, as well as common 'previously known as' IDs for those that were changed for lore pu**rposes.
+If you have come to Europa from Bay or /tg/ (or related forks) you will likely find some confusingly renamed chemicals and adjusted recipes. This page will list all chemicals and their effects, as well as common 'previously known as' IDs for those that were changed for lore purposes.
 
 # Chemical reactions
 
 | Chemical | Recipe | Product | Effects |
 | --- | --- | --- | --- | --- | --- | --- |
-| Adrenaline | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
+| Adrenaline (aka. inaprovaline) | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
 | Dylovene | 1 silicon 1 potassium 1 ammonia  | 3u | Dylovene is a broad-spectrum antitoxin. |
 | Morphine | 1 adrenaline 1 ethanol 1 acetone  | 3u | An opiod painkiller. |
 | Paracetamol | 1 morphine 1 sugar 1 water  | 3u | Most probably know this as Tylenol, but this chemical is a mild, simple painkiller. |
