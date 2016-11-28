@@ -2,8 +2,8 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 
 # Chemical reactions
 
-| Chemical | Recipe | Product | Effects |
-| --- | --- | --- | --- | --- | --- | --- |
+| Name | Recipe | Product | Effects |
+| --- | --- | --- | --- |
 | Adrenaline (previously inaprovaline) | 1 acetone 1 carbon 1 sugar  | 3u | Adrenaline is a hormone used as a drug to treat cardiac arrest and other cardiac dysrhythmias resulting in diminished or absent cardiac output. |
 | Dylovene | 1 silicon 1 potassium 1 ammonia  | 3u | Dylovene is a broad-spectrum antitoxin. |
 | Morphine | 1 adrenaline 1 ethanol 1 acetone  | 3u | An opiod painkiller. |
@@ -45,7 +45,7 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Azosurfactant | 2 hydrazine 2 carbon 1 sacid  | 5u | A isocyanate liquid that forms a foam when mixed with water. |
 | Diethylamine | 1 ammonia 1 ethanol  | 2u | A secondary amine, mildly corrosive. |
 | Space cleaner | 1 ammonia 1 water  | 2u | A compound used to clean things. Now with 50% more sodium hypochlorite! |
-| Plant-B-Gone | 1 toxin 4 water  | 5u | A harmful toxic mixture to kill plantlife. Do not ingest! |
+| Weed Killer | 1 toxin 4 water  | 5u | A harmful toxic mixture to kill plantlife. Do not ingest! |
 | Foaming Agent | 1 lithium 1 hydrazine  | 1u | A agent that yields metallic foam when mixed with light metal and a strong acid. |
 | Glycerol | 3 cornoil 1 sacid  | 1u | Glycerol is a simple polyol compound. Glycerol is sweet-tasting and of low toxicity. |
 | Sodium Chloride | 1 sodium 1 hclacid  | 2u | A salt made of sodium chloride. Commonly used to season food. |
@@ -61,14 +61,25 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Mutation Toxin | 1 enzyme  | 1u | A corruptive toxin produced by slimes. |
 | Slime Frost Oil | 1 enzyme  | 10u | A special oil that noticably chills the body. Extracted from Ice Peppers. |
 | Slime Capsaicin Oil | 1 blood  | 10u | This is what makes chilis hot. |
-| Slime Jam | 1 sugar  | 10u | A gooey semi-liquid produced from one of the deadliest lifeforms in existence. SO REAL. |
 | Slime Glycerol | 1 enzyme  | 8u | Glycerol is a simple polyol compound. Glycerol is sweet-tasting and of low toxicity. |
 | Advanced Mutation Toxin | 1 enzyme  | 1u | A dangerously unstable mutagen produced by slimes. |
+
+
+# Food and condiments
+
+| Name | Recipe | Product | Effects |
+| --- | --- | --- | --- |
+| Hot Ramen | 1 water 3 dry_ramen  | 3u | The noodles are boiled, the flavors are artificial, just like being back in school. |
+| Hell Ramen | 1 capsaicin 6 hot_ramen  | 6u | The noodles are boiled, the flavors are artificial, just like being back in school. |
+| Slime Jam | 1 sugar  | 10u | A gooey semi-liquid produced from one of the deadliest lifeforms in existence. SO REAL. |
 | Hot Coco | 5 water 1 coco  | 5u | Made with love! And cocoa beans. |
 | Soy Sauce | 4 soymilk 1 sacid  | 5u | A salty sauce made from the soy plant. |
 | Ketchup | 2 tomatojuice 1 water 1 sugar  | 4u | Ketchup, catsup, whatever. It's tomato paste. |
-| Hot Ramen | 1 water 3 dry_ramen  | 3u | The noodles are boiled, the flavors are artificial, just like being back in school. |
-| Hell Ramen | 1 capsaicin 6 hot_ramen  | 6u | The noodles are boiled, the flavors are artificial, just like being back in school. |
+
+# Beverages
+
+| Name | Recipe | Product | Effects |
+| --- | --- | --- | --- |
 | Goldschlager | 10 vodka 1 gold  | 10u | 100 proof cinnamon schnapps, made for alcoholic teen girls on spring break. |
 | Patron | 10 tequilla 1 silver  | 10u | Tequila with silver in it, a favorite of alcoholic women in the club scene. |
 | Bilk | 1 milk 1 beer  | 2u | This appears to be beer mixed with milk. Disgusting. |
@@ -106,7 +117,6 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Atomic Bomb | 10 b52 1 uranium  | 10u | Nuclear proliferation never tasted so good. |
 | Margarita | 2 tequilla 1 limejuice  | 3u | On the rocks with salt on the rim. Arriba~! |
 | Long Island Iced Tea | 1 vodka 1 gin 1 tequilla 3 cubalibre  | 6u | The liquor cabinet, brought together in a delicious mix. Intended for middle-aged alcoholic women only. |
-| Long Island Iced Tea | 1 vodka 1 gin 1 tequilla 3 cubalibre  | 6u | The liquor cabinet, brought together in a delicious mix. Intended for middle-aged alcoholic women only. |
 | Three Mile Island Iced Tea | 10 longislandicedtea 1 uranium  | 10u | Made for a woman, strong enough for a man. |
 | Whiskey Soda | 2 whiskey 1 sodawater  | 3u | For the more refined customer. |
 | Black Russian | 2 vodka 1 kahlua  | 3u | For the lactose-intolerant. Still as classy as a White Russian. |
@@ -124,7 +134,6 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Sbiten | 10 mead 1 capsaicin  | 10u | A spicy Mead! Might be a little hot for the little guys! |
 | Red Mead | 1 blood 1 mead  | 2u | The true Viking's drink! Even though it has a strange red color. |
 | Mead | 1 sugar 1 water **Catalysts:** 5 enzyme  | 2u | A Viking's drink, though a cheap one. |
-| Iced Beer | 10 beer 1 frostoil  | 10u | A beer which is so cold the air around it freezes. |
 | Iced Beer | 5 beer 1 ice  | 6u | A beer which is so cold the air around it freezes. |
 | Grog | 1 rum 1 water  | 2u | Watered-down rum, pirate approved! |
 | Soy Latte | 1 coffee 1 soymilk  | 2u | A nice and tasty beverage while you are reading your hippie books. |
@@ -152,6 +161,8 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Oxyphoron | 1 oxygen 1 phoron  | 2u | An exceptionally flammable molecule formed from deuterium synthesis. |
 
 # Additional chemicals
+
+There are also many chemicals that are not available via chemical reactions, and must be obtained through some other method such as botany or a cargo order.
 
 | Chemical | Effects |
 | --- | --- |
@@ -214,7 +225,6 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Coffee | Coffee is a brewed drink prepared from roasted seeds, commonly called coffee beans, of the coffee plant. |
 | The Doctor's Delight | A gulp a day keeps the MediBot away. That's probably for the best. |
 | Ice | Frozen water, your dentist wouldn't like you chewing this. |
-| Drink | Uh, some kind of drink. |
 | Banana Juice | The raw essence of a banana. |
 | Berry Juice | A delicious blend of several different kinds of berries. |
 | Carrot juice | It is just like a carrot but without crunching. |
@@ -230,21 +240,12 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Tonic Water | It tastes strange but at least the quinine keeps the Space Malaria at bay. |
 | Space Cola | A refreshing beverage. |
 | Soda | Enjoying this refreshing drink is mandatory. |
-| cherry cola | A delicious blend of 42 different flavours |
+| Cherry Cola | A delicious blend of 42 different flavours |
 | Space-Up | Tastes like a hull breach in your mouth. |
 | Lemon Lime | A tangy substance made of 0.5% natural citrus! |
 | Dry Ramen | Space age food, since August 25, 1958. Contains dried noodles, vegetables, and chemicals that boil in contact with water. |
 | Nicotine | Stimulates and relaxes the mind and body. |
-| Red crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Orange crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Yellow crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Green crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Blue crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Purple crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Grey crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Brown crayon dust | Intensely coloured powder obtained by grinding crayons. |
 | Crayon dust | Intensely coloured powder obtained by grinding crayons. |
-| Adminordrazine | It's magic. We don't have to explain it. |
 | Gold | Gold is a dense, soft, shiny metal and the most malleable and ductile metal known. |
 | Silver | A soft, white, lustrous transition metal, it has the highest electrical conductivity of any element and the highest thermal conductivity of any metal. |
 | Uranium | A silvery-white metallic chemical element in the actinide series, weakly radioactive. |
@@ -263,9 +264,6 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Beer | An alcoholic beverage made from malted grains, hops, yeast, and water. The fermentation appears to be incomplete. |
 | Serotrotium | A chemical compound that promotes concentrated production of the serotonin neurotransmitter in humans. |
 | Psilocybin | A strong psychotropic derived from certain species of mushroom. |
-| Reagent | A non-descript chemical. |
-| Nanomachines | Microscopic construction robots. |
-| Xenomicrobes | Microbes with an entirely alien cellular structure. |
 | Silicon | A tetravalent metalloid, silicon is less reactive than its chemical analog carbon. |
 | Tungsten | A chemical element, and a strong oxidising agent. |
 | Menthol | Tastes naturally minty, and imparts a very mild numbing sensation. |
@@ -276,5 +274,3 @@ If you have come to Europa from Bay or /tg/ (or related forks) you will likely f
 | Three Eye | A dangerously addictive neurotoxin-neurostimulator, rumoured to be capable of opening the third eye of the mind - perhaps permanently. |
 | Short | A broad-spectrum antichemical agent which suppresses many other drugs. |
 | Crystallizing Agent | A strange, glasslike substance that crystallizes matter. |
-
-There are also many chemicals that are not available via chemical reactions, and must be obtained through some other method such as botany or a cargo order.
