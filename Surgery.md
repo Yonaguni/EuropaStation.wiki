@@ -1,26 +1,26 @@
 ### Basic surgery
 | Surgery | Tool | Description |
 | --- | --- | --- |
-| Mend internal bleeding. | needle and sutures, cable coil  | Repair an internal bleed. Requires an incision and split skull/ribcage. |
-| Disinfect wound | Anything containing a disinfectant.  | Disinfect an incision or wound to prevent infections. |
-| Cauterize bleeders. | cautery cigarette cheap lighter welding tool  | Prevent an incision from bleeding. Requires an incision. |
-| Suture wound. | needle and sutures, cable coil  | Closes a wound or incision. Requires an open wound or incision. |
 | Begin incision. | scalpel, kitchen knife, shard  | Create an incision. |
-| Amputate limb. | circular saw, hatchet  | Completely amputate a limb. |
+| Cauterize bleeders. | cautery cigarette cheap lighter welding tool  | Prevent an incision from bleeding. Requires an incision. |
+| Disinfect wound | Anything containing a disinfectant.  | Disinfect an incision or wound to prevent infections. |
 | Repair bone | bone gel, screwdriver  | Finish repairing damaged bones. Requires an incision and is performed after setting a bone. |
+| Suture wound. | needle and sutures, cable coil  | Closes a wound or incision. Requires an open wound or incision. |
 
 ### Internal organ surgery
 | Surgery | Tool | Description |
 | --- | --- | --- |
+| Mend internal bleeding. | needle and sutures, cable coil  | Repair an internal bleed. Requires an incision and split skull/ribcage. |
 | Detach internal organ. | scalpel kitchen knife shard  | Detach an internal organ to prepare it for removal. Requires an incision and a split skull/ribcage. |
 | Reattach internal organ. | needle and sutures cable coil  | Reattach an internal organ. Requires the organ to be present but not connected, an incision and a split skull/ribcage. |
 | Remove internal organ. | hemostat wirecutters fork  | Remove an internal organ. Requires a detached organ, an incision and a split skull/ribcage. |
 | Replace internal organ. | organ  | Replace an internal organ. Requires the organ to be missing, an incision and a split skull/ribcage. |
 | Repair internal organ. | needle and sutures cable coil  | Repair internal organ damage. Requires an incision and a split skull/ribcage. |
 
-### Limb replacement surgery
+### Limb surgery
 | Surgery | Tool | Description |
 | --- | --- | --- |
+| Amputate limb. | circular saw, hatchet  | Completely amputate a limb. |
 | Reattach limb. | external  | Reattach a severed limb. Requires the previous limb to be removed and (if applicable) the resulting stump to be amputated. |
 | Reconnect limb. | hemostat cable coil mousetrap  | Continue reattaching a severed limb. Requires a fresh limb to have been placed on the body. |
 
