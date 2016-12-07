@@ -1,1 +1,1 @@
-Welcome to the EuropaStation wiki! This is mostly a scratchpad for discussion and reference at the moment, so if you're looking for mechanics or how-to, you'd be better off asking on irc.sorcery.net #yonaguni or on the [forums](https://wetskrell.org/water).
+Welcome to the EuropaStation wiki! Most mechanical questions are better answered by the Baystation 12 wiki at https://wiki.baystation12.net/ as only specific divergences are detailed here.
