@@ -4,6 +4,7 @@
 | Begin incision. | scalpel, kitchen knife, shard  | Create an incision. |
 | Cauterize bleeders. | cautery cigarette cheap lighter welding tool  | Prevent an incision from bleeding. Requires an incision. |
 | Disinfect wound | Anything containing a disinfectant.  | Disinfect an incision or wound to prevent infections. |
+| Split bone | circular saw, hatchet | Opens bones up, allowing access to internal organs. Requires an incision. |
 | Repair bone | bone gel, screwdriver  | Finish repairing damaged bones. Requires an incision and is performed after setting a bone. |
 | Suture wound. | needle and sutures, cable coil  | Closes a wound or incision. Requires an open wound or incision. |
 
@@ -43,6 +44,7 @@
 ### Prosthetic surgery
 | Surgery | Tool | Description |
 | --- | --- | --- |
+| Install prosthetic limb. | robot limb | Install a prosthetic limb. Requires the previous limb to be removed and (if applicable) the resulting stump to be amputated. |
 | Unscrew hatch. | screwdriver, coin, knife  | Unscrew the maintenance hatch of a robotic limb. |
 | Open Hatch. | retractor crowbar weapon  | Open the maintenance hatch of a robotic limb. Requires it to be unscrewed. |
 | Close Hatch. | retractor crowbar weapon  | Close the maintenance hatch of a robotic limb. Requires it to be open. |
@@ -59,4 +61,3 @@
 | Surgery | Tool | Description |
 | --- | --- | --- |
 | Remove hardsuit. | welding tool, circular saw, plasma cutter, some psychic powers | Cut through a hardsuit to remove it from someone. Requires them to be wearing a hardsuit. |
-| Install prosthetic limb. | robot limb | Install a prosthetic limb. Requires the previous limb to be removed and (if applicable) the resulting stump to be amputated. |
