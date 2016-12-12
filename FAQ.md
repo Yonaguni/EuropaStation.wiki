@@ -7,6 +7,7 @@ Kind of. https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katyd
 Kind of. The underwater map is still in development, but if you adminhelp and ask nicely we can turn the space map into an ocean.
 
 **I'm getting a blank screen on my PDA/consoles, what gives?**
+
 NanoUI is arse and the VPS the server runs on is also arse. The only way we've found to fix this (unreliably), other than time, is:
 
 If you are getting a blank white interface from NanoUI, the only known reliable fix is to:
