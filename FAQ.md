@@ -6,6 +6,21 @@ Kind of. https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katyd
 
 Kind of. The underwater map is still in development, but if you adminhelp and ask nicely we can turn the space map into an ocean.
 
+**I'm getting a blank screen on my PDA/consoles, what gives?**
+NanoUI is arse and the VPS the server runs on is also arse. The only way we've found to fix this (unreliably), other than time, is:
+
+If you are getting a blank white interface from NanoUI, the only known reliable fix is to:
+- Download the codebase locally from https://github.com/Yonaguni/EuropaStation 
+- Extract it somewhere. Open Dream Maker, which is installed with BYOND, then open the baystation12.dme file via Dream Maker. 
+- Hit build > compile and wait for 200 years. If it completes with 0 errors and warnings you're fine.
+- Open Dream Daemon, click the ..., navigate to baystation12.dmb in the same folder as the .dme, and select it. Press the green GO button and wait another 200 years. DD will freeze/hang several times.
+- Copy admins.txt and admin_ranks.txt from config/example to config. Add your ckey to admins.txt in the format `ckey - Host`.
+- Click the yellow button to join.
+- Access the required interfaces to force them to load in your local cache.
+- Try to access them on the main server.
+
+Hopefully this fixes the issue. In the meantime, if you need to access PDA features, some of them are available with right-click.
+
 **What the shit is an aspect?**
 
 A D&D 3.5-style feat that you can choose in character generation to give yourself gear, psi powers, better skills, etc.
