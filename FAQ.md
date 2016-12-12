@@ -15,7 +15,7 @@ A D&D 3.5-style feat that you can choose in character generation to give yoursel
 Psychic powers. You can buy ranks in character generation via the Aspect system, starting with Gifted (useless alone) and proceeding into Latent through to Grandmaster in each of the five psi trees. Alternatively, if you're an antagonist in a paramount round, you will get a head-worn cerebroenergetic enhancer which will give you ranks in all the power trees.
 
 The trees are as follows:
-- Farsense: broken, don't suse it. Will be mesons, xray, tracking people at range, etc.
+- Farsense: broken, don't use it. Will be mesons, xray, tracking people at range, etc.
 - Coercion: mind control. Disarm, blind, at max level make someone a mindslave.
 - Creative: create and manipulate energy. Make sparks, electrocute people.
 - Psychokinetic: telepathy. Get a psychic combi-tool, cut through walls, etc.
