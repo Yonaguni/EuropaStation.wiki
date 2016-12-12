@@ -46,3 +46,7 @@ Psi power comes out of a pool of points visible on your stat panel, and if you e
 **How do I into gunsmithing?**
 
 Use a screwdriver/fork/coin/small edged object to field-strip a gun, then drag it onto you to remove parts and click parts on it to readd them. You can also position the parts using a screwdriver and paint them using paint, but this is apparently a bit buggy at the moment and may not work. Yes, we know that gunsmithing is absurdly overpowered, it'll get balanced down the track.
+
+**Someone put a hole into the floor and the ocean is coming in, what do I do?**
+
+Ocean turfs will act as infinite water sources until built over with lattices and floor tiles, like space. Water will evaporate if it reaches a low enough level, so until we add proper drains, your best bet is just to spread the flood around after fixing the source, and wait for it to evaporate, Dwarf Fortress style.
