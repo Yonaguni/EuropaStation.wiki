@@ -1,5 +1,7 @@
 **This server is really laggy.**
 
+That's not a question, but:
+
 1. Do you mean that the tickrate is higher than you're used to? 
 2. Are you getting input lag?
 3. Are you getting a low framerate?
@@ -15,7 +17,7 @@ If yes to 4, this may be due to inround events like mass deletions or bombs, and
 
 **Is there a map?**
 
-Kind of. https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katydid/katydid-1.png
+[Kind of](https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katydid/katydid-1.png).
 
 **Is this the underwater server?**
 
@@ -29,7 +31,6 @@ Update your BYOND version to 510+ and make sure you have hardware rendering turn
 
 NanoUI is arse and the VPS the server runs on is also arse. The only way we've found to fix this (unreliably), other than time, is:
 
-If you are getting a blank white interface from NanoUI, the only known reliable fix is to:
 - Download the codebase locally from https://github.com/Yonaguni/EuropaStation 
 - Extract it somewhere. Open Dream Maker, which is installed with BYOND, then open the baystation12.dme file via Dream Maker. 
 - Hit build > compile and wait for 200 years. If it completes with 0 errors and warnings you're fine.
