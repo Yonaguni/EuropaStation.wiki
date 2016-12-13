@@ -1,3 +1,18 @@
+**This server is really laggy.**
+
+1. Do you mean that the tickrate is higher than you're used to? 
+2. Are you getting input lag?
+3. Are you getting a low framerate?
+4. Are you getting lag spikes?
+
+If you answered yes to 1, then it's not lag, it's just tickrate, not a lot we can do there as it's already as low as we can go while still being performant. 
+
+If yes to 2, this is legitimate network lag and there's not a lot we can do about it - it might be because you're a long way from the server or such, but it generally isn't on the server's end. 
+
+If yes to 3, make sure your client is updated to the latest BYOND beta - the lighting system we use is quite demanding and is known to cause serious clientside lag for low-end machines or people running out of date BYOND clients.
+
+If yes to 4, this may be due to inround events like mass deletions or bombs, and is something that may need to be reported to the bug tracker.
+
 **Is there a map?**
 
 Kind of. https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katydid/katydid-1.png
