@@ -66,3 +66,11 @@ Use a screwdriver/fork/coin/small edged object to field-strip a gun, then drag i
 **Someone put a hole into the floor and the ocean is coming in, what do I do?**
 
 Ocean turfs will act as infinite water sources until built over with lattices and floor tiles, like space. Water will evaporate if it reaches a low enough level, so until we add proper drains, your best bet is just to spread the flood around after fixing the source, and wait for it to evaporate, Dwarf Fortress style.
+
+**I want to help the server, what can I do?**
+
+You read this far and you're still interested in the server so much that you want to help? Wow! Well, there are several things you can do.
+ - **Coding**: If you can write something that resembles code and know your way around Git, you can talk to submit PRs for review and there's a good chance they'll be merged. If you can't code or Git, you can ask around on our Discord and we'll see what we can do to help you learn. Bug fixes are always welcome, but helping with features is nice too!
+ - **Spriting**: It's like coding, but for artists. See above, but replace code with sprites. There's a bunch of old things we want to give new sprites, and some new things that will need sprites. You'll definitely want to ask around if to help with this, due to stylistic concerns. Be prepared to show off screenshots of your sprites.
+ - **Mapping**: Maps don't make themselves. People do. And even after the basic maps are done, there's still plenty of detail to be added in and refining to be done. 
+ - **Money**: Maybe you don't have the time or skill to help about with the above. That's okay! It turns out, servers cost money to rent, so if you chipped in, that'd help us out too.
