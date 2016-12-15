@@ -19,13 +19,6 @@ If yes to 4, this may be due to inround events like mass deletions or bombs, and
 
 [Kind of](https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katydid/katydid-1.png).
 
-**How do I do XYX? It's not like on other servers.**
-
-Some server-specific guides are visible on the right. A few quick links to get you started:
-- https://github.com/Yonaguni/EuropaStation/wiki/Fusion-Engine
-- https://github.com/Yonaguni/EuropaStation/wiki/Surgery
-- https://github.com/Yonaguni/EuropaStation/wiki/Chemicals-and-Reactions
-
 **Is this the underwater server?**
 
 Kind of. The underwater map is still in development, but if you adminhelp and ask nicely we can turn the space map into an ocean.
@@ -73,6 +66,13 @@ Use a screwdriver/fork/coin/small edged object to field-strip a gun, then drag i
 **Someone put a hole into the floor and the ocean is coming in, what do I do?**
 
 Ocean turfs will act as infinite water sources until built over with lattices and floor tiles, like space. Water will evaporate if it reaches a low enough level, so until we add proper drains, your best bet is just to spread the flood around after fixing the source, and wait for it to evaporate, Dwarf Fortress style.
+
+**How do I do this other XYX thing? It's not like on other servers.**
+
+Some server-specific guides are visible on the right. A few quick links to get you started:
+- https://github.com/Yonaguni/EuropaStation/wiki/Fusion-Engine
+- https://github.com/Yonaguni/EuropaStation/wiki/Surgery
+- https://github.com/Yonaguni/EuropaStation/wiki/Chemicals-and-Reactions
 
 **I want to help the server, what can I do?**
 
