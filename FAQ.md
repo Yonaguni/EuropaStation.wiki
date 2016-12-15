@@ -19,6 +19,13 @@ If yes to 4, this may be due to inround events like mass deletions or bombs, and
 
 [Kind of](https://github.com/Yonaguni/EuropaStation/blob/master/nano/images/katydid/katydid-1.png).
 
+**How do I do XYX? It's not like on other servers.**
+
+Some server-specific guides are visible on the right. A few quick links to get you started:
+- https://github.com/Yonaguni/EuropaStation/wiki/Fusion-Engine
+- https://github.com/Yonaguni/EuropaStation/wiki/Surgery
+- https://github.com/Yonaguni/EuropaStation/wiki/Chemicals-and-Reactions
+
 **Is this the underwater server?**
 
 Kind of. The underwater map is still in development, but if you adminhelp and ask nicely we can turn the space map into an ocean.
