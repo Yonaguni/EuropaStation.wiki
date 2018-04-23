@@ -19,4 +19,5 @@ Mechs are large, powerful suits that have a human pilot and can have numerous de
 
 ## Deconstruction
 + Activate maintenance protocols from inside the mech.
++ Wrench.
 + Crowbar.
